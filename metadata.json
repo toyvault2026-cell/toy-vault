@@ -1,0 +1,6 @@
+{
+  "name": "TOY VAULT",
+  "description": "Curated online destination for fine die-cast automobiles, precision RC models, action figures, and collectibles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
